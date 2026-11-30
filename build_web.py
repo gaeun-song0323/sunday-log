@@ -63,6 +63,12 @@ new = ".detail-wrap{padding:calc(22px + var(--safe-t)) calc(24px + var(--safe-r)
 assert old in html
 html = html.replace(old, new, 1)
 
+# 표지 아래쪽 그라데이션: 새 표지(인물 아래 빈 여백) 위에서 SERMON JOURNAL·SundayLog 글자가 또렷하게
+old = "linear-gradient(to bottom, rgba(250,246,238,.55) 0%, rgba(250,246,238,0) 18%, rgba(250,246,238,0) 52%, rgba(250,246,238,.72) 82%, var(--paper) 100%)"
+new = "linear-gradient(to bottom, rgba(250,246,238,.55) 0%, rgba(250,246,238,0) 18%, rgba(250,246,238,0) 46%, rgba(250,246,238,.50) 66%, rgba(250,246,238,.88) 82%, var(--paper) 100%)"
+assert old in html
+html = html.replace(old, new, 1)
+
 # 홈 화면 표지 위쪽 안전 영역(상태 표시줄과 겹치지 않게)
 old = ".screen{display:none;padding-bottom:calc(88px + var(--safe-b))}"
 new = ".screen{display:none;padding-bottom:calc(88px + var(--safe-b));padding-left:var(--safe-l);padding-right:var(--safe-r)}"

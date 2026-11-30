@@ -2,7 +2,7 @@
    iPhone 홈 화면 앱을 비행기 모드·전파 약한 예배당에서도 열 수 있도록,
    열 때마다 새 파일을 먼저 받아 두고(network-first) 실패하면 마지막에 받아 둔 파일을 보여 준다.
    기록은 이 캐시가 아니라 브라우저 localStorage 에만 저장된다. */
-const CACHE = 'sundaylog-web-v1';
+const CACHE = 'sundaylog-web-v2';
 const ASSETS = [
   './',
   './index.html',
